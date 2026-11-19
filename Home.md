@@ -1,4 +1,4 @@
-# Oruga: instrumentación, seguridad e integración de una plataforma robótica base
+# Informe de proyecto: Integrar robot de exterior Oruga para robótica agropecuaria
 
 **Autores:** Fabricio Correa (fabriciocorreac@protonmail.com), Pablo Lignelli (pablo.lignelli@fing.edu.uy)
 
