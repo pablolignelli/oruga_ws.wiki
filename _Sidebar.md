@@ -7,7 +7,6 @@
    - [Carga de batería](Carga-de-batería)
    - [Medidor de batería](Medidor-de-batería)
    - [Gabinete, chasis y organización](Gabinete-chasis-y-organización)
-   - [Conexión con sistema externo](Conexión-con-sistema-externo)
    - [Adicionales](Adicionales)
 4. [Conclusiones](Conclusiones)
 
