@@ -35,7 +35,7 @@ Se discuten las alternativas evaluadas, las decisiones de diseño y los aspectos
 
 1. [Plataforma Oruga](Plataforma-Oruga)
 2. [Objetivo del proyecto](Objetivo-del-proyecto)
-3. [Desarrollo](Desarrollo)
+3. Desarrollo
    - [Botón de emergencia](Botón-de-emergencia)
    - [Carga de batería](Carga-de-batería)
    - [Medidor de batería](Medidor-de-batería)

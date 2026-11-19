@@ -3,7 +3,7 @@
 1. [Introducción](Introducción)
 2. [Plataforma Oruga y su contexto](Plataforma-Oruga)
 3. [Objetivo del proyecto](Objetivo-del-proyecto)
-4. [Desarrollo](Desarrollo)
+4. Desarrollo
    - [Botón de emergencia](Botón-de-emergencia)
    - [Carga de batería](Carga-de-batería)
    - [Medidor de batería](Medidor-de-batería)

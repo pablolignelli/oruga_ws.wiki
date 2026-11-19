@@ -6,4 +6,4 @@ El código y los esquemáticos del robot están disponibles en [\[8\]](Referenci
 - Sistema ROS 2: <https://github.com/xopxe/oruga_ws>
 
 ---
-Anterior: [Desarrollo](Desarrollo) · Siguiente: [Referencias](Referencias)
+Anterior: [Conclusiones](Conclusiones) · Siguiente: [Referencias](Referencias)
