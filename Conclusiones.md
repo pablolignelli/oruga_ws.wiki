@@ -10,7 +10,7 @@ La tabla siguiente compara lo planteado con lo logrado.
 |---|---|
 | Medidor de batería | Completada |
 | Interruptor de parada de emergencia | Completada |
-| Odroid en gabinete sobre el robot | Gabinete listo; fijación al chasis pendiente |
+| Odroid en gabinete sobre el robot | Gabinete listo |
 | Ajustar todo al chasis | Completada |
 | Cargador de batería | Fuera de alcance |
 | Esquemáticos (tarea agregada) | Completada |
